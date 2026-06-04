@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Flight Log">83a9023447d54f10ad9997bf016d438a</ais_search_source>
+        <label>Flight Log</label>
+        <name>Flight Log</name>
+        <order>100</order>
+        <search_context_config display_value="FlowGaze AI Search Configuration">0da90ef0c3d54f108cbe4e8592802fe6</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 10:27:43</sys_created_on>
+        <sys_id>8ba9023447d54f10ad9997bf016d43b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Flight Log</sys_name>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_search_filter_8ba9023447d54f10ad9997bf016d43b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 10:27:43</sys_updated_on>
+    </sys_search_filter>
+</record_update>

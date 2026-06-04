@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <app_config display_value="FlowGaze App Config">05a90ef003d54f1093a8c417bfb39aef</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
+        <event_mappings/>
+        <macroponent display_value="Remediation Rule">77a9423447d54f10ad9997bf016d43f5</macroponent>
+        <macroponent_config/>
+        <name>Remediation Rule Record Page</name>
+        <order>100</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition>table=x_1848385_flowgaze_remediation_rule</screen_condition>
+        <screen_type display_value="Record">05a90ef013d54f1063d6d573e3bac9e4</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 10:27:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>40b9823447d54f10ad9997bf016d4331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Remediation Rule Record Page</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_ux_screen_40b9823447d54f10ad9997bf016d4331</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 10:27:47</sys_updated_on>
+    </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=40b9823447d54f10ad9997bf016d4331"/>
+</record_update>

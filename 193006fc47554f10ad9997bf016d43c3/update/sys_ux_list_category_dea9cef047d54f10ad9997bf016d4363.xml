@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <configuration display_value="FlowGaze_menu_config">56a9cef047d54f10ad9997bf016d433a</configuration>
+        <description/>
+        <order>200</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 10:27:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dea9cef047d54f10ad9997bf016d4363</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Payload Vault</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_ux_list_category_dea9cef047d54f10ad9997bf016d4363</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 10:27:41</sys_updated_on>
+        <title>Payload Vault</title>
+    </sys_ux_list_category>
+</record_update>

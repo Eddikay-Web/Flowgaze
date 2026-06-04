@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary display_value="x_1848385_flowgaze_flowgaze_search_profile_default_spell_check_dictionary">07a9023447d54f10ad9997bf016d4395</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="flowgaze Search Profile">c1a90ef076d54f1094c8007322580df0</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 10:27:43</sys_created_on>
+        <sys_id>cba9023447d54f10ad9997bf016d439b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1848385_flowgaze_flowgaze_search_profile_default_spell_check_dictionary.flowgaze Search Profile</sys_name>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_cba9023447d54f10ad9997bf016d439b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 10:27:43</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Payload Vault">17a9423447d54f10ad9997bf016d4310</ais_search_source>
+        <label>Payload Vault</label>
+        <name>Payload Vault</name>
+        <order>200</order>
+        <search_context_config display_value="FlowGaze AI Search Configuration">0da90ef0c3d54f108cbe4e8592802fe6</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 10:27:44</sys_created_on>
+        <sys_id>d3a9423447d54f10ad9997bf016d431b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Payload Vault</sys_name>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_search_filter_d3a9423447d54f10ad9997bf016d431b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 10:27:44</sys_updated_on>
+    </sys_search_filter>
+</record_update>

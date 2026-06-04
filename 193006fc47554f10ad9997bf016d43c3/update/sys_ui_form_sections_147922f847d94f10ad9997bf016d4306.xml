@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="147922f847d94f10ad9997bf016d4306" sys_domain="global" table="x_1848385_flowgaze_flight_log" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 12:46:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>987922f847d94f10ad9997bf016d430d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1848385_flowgaze_flight_log" name="x_1848385_flowgaze_flight_log" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">147922f847d94f10ad9997bf016d4306</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_flight_log" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">84b9423447d54f10ad9997bf016d43cb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 12:46:31</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 12:46:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>947922f847d94f10ad9997bf016d430f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1848385_flowgaze_flight_log" name="x_1848385_flowgaze_flight_log" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">147922f847d94f10ad9997bf016d4306</sys_ui_form>
+            <sys_ui_section caption="Flow engine context" display_value="Flow engine context" name="x_1848385_flowgaze_flight_log" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">107922f847d94f10ad9997bf016d4302</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 12:46:31</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1848385_flowgaze_flight_log</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 12:46:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>147922f847d94f10ad9997bf016d4306</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1848385_flowgaze_flight_log</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+            <sys_update_name>sys_ui_form_sections_147922f847d94f10ad9997bf016d4306</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 12:46:31</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace FlowGaze 0" name="workspace-flowgaze-0">05a90ef012d54f10c263769511bf7be5</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

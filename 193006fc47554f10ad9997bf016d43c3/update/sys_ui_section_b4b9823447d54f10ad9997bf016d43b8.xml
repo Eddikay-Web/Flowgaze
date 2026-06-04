@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="b4b9823447d54f10ad9997bf016d43b8" sys_domain="global" table="x_1848385_flowgaze_remediation_rule" version="3" view="workspace-flowgaze-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>3ea2304d475d8f10ad9997bf016d4363</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>rule_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>baa2304d475d8f10ad9997bf016d4364</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>3aa2304d475d8f10ad9997bf016d4365</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>b6a2304d475d8f10ad9997bf016d4366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>max_retry_attempts</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>36a2304d475d8f10ad9997bf016d4367</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>matching_error_string</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>b2a2304d475d8f10ad9997bf016d4368</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>retry_delay_s</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 22:46:04</sys_created_on>
+            <sys_id>32a2304d475d8f10ad9997bf016d4369</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1848385_flowgaze_remediation_rule" sys_domain="global" view="05a90ef012d54f10c263769511bf7be5">b4b9823447d54f10ad9997bf016d43b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 22:46:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1848385_flowgaze_remediation_rule</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-03 10:27:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b4b9823447d54f10ad9997bf016d43b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1848385_flowgaze_remediation_rule</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+            <sys_update_name>sys_ui_section_b4b9823447d54f10ad9997bf016d43b8</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-03 10:27:50</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace FlowGaze 0" name="workspace-flowgaze-0">05a90ef012d54f10c263769511bf7be5</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
