@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9831867047954f10ad9997bf016d438f" label="Flight Log" max_length="40" name="x_1848385_flowgaze_flight_log" text_index="true" type="collection">
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Failure" sequence="2" value="failure"/>
+                <element inactive_on_update="false" label="Success" sequence="0" value="success"/>
+                <element inactive_on_update="false" label="Warning" sequence="1" value="warning"/>
+                <element inactive_on_update="false" label="Retired" sequence="3" value="retired"/>
+            </choice>
+        </element>
+        <element label="Execution Duration (ms)" max_length="255" name="execution_duration_ms" type="integer"/>
+        <element choice="1" label="Integration Name" max_length="100" name="integration_name" type="string">
+            <choice>
+                <element inactive_on_update="false" label="AWS EC2 Spoke - Provision Instance" value="AWS EC2 Spoke - Provision Instance"/>
+                <element inactive_on_update="false" label="Microsoft Teams Spoke" value="Microsoft Teams Spoke"/>
+                <element inactive_on_update="false" label="Salesforce CRM Spoke" value="Salesforce CRM Spoke"/>
+                <element inactive_on_update="false" label="Jira Spoke" value="Jira Spoke"/>
+            </choice>
+        </element>
+        <element label="Triggered By" max_length="32" name="triggered_by" reference="sys_user" type="reference"/>
+        <element label="Flow Context" max_length="32" name="low_context" reference="sys_flow_context" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" label="Direction" max_length="40" name="direction" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Inbound" sequence="0" value="inbound"/>
+                <element inactive_on_update="false" label="Outbound" sequence="1" value="outbound"/>
+            </choice>
+        </element>
+        <element label="Payload Size (KB)" max_length="38" name="payload_size_kb" type="decimal"/>
+        <index name="index">
+            <element name="low_context"/>
+        </index>
+        <index name="index2">
+            <element name="triggered_by"/>
+        </index>
+    </element>
+</database>

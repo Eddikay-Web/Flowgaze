@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="FlowGaze Engine">4f81f9494795cf10ad9997bf016d43d8</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>Flowgaze Operational Command Center</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1848385_flowgaze_flight_log</name>
+        <order>200</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query>/now/platform-analytics-workspace/dashboards/params/edit/false/sys-id/6319927e47158f50ad9997bf016d431e</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-09 19:18:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d28bbe3a47598f50ad9997bf016d435c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Flowgaze Operational Command Center</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_app_module_d28bbe3a47598f50ad9997bf016d435c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 09:15:55</sys_updated_on>
+        <timeline_page/>
+        <title>Flowgaze Operational Command Center</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

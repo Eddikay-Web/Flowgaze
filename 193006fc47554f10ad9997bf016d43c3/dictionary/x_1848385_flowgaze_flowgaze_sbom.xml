@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6fe43a5247558b50ad9997bf016d432b" label="FlowGaze SBOM" max_length="40" name="x_1848385_flowgaze_flowgaze_sbom" type="collection">
+        <element label="Version" max_length="40" name="version" type="string"/>
+        <element label="Component Link" max_length="32" name="component_link" reference="x_1848385_flowgaze_flowgaze_sdlc_component" type="reference"/>
+        <element label="Package Name" max_length="100" name="package_name" type="string"/>
+        <index name="index">
+            <element name="component_link"/>
+        </index>
+    </element>
+</database>

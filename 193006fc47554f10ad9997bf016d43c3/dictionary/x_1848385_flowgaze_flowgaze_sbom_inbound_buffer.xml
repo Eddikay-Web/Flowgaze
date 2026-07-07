@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1bd7f21a47558b50ad9997bf016d43b5" label="FlowGaze SBOM Inbound Buffer" max_length="40" name="x_1848385_flowgaze_flowgaze_sbom_inbound_buffer" type="collection">
+        <element label="Raw Payload String" max_length="40" name="raw_payload_string" type="string"/>
+    </element>
+</database>

@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Default user role</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>/ykRULlRjF0iFGvWmLTUP1Te1dyjfM3heJW3JvbBZiQ=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1848385_flowgaze.user</name>

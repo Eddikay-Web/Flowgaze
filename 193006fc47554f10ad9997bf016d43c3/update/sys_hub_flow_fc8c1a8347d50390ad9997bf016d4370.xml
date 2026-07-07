@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=315210000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>flowgaze_telemetry_simulator_engine</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Flight Log Record","reference":"x_1848385_flowgaze_flight_log","reference_display":"Flight Log","type":"reference","base_type":"reference","usedInstances":{"542faccb-1f1f-4a06-9c4f-67df9a0d5c3f":["record"],"e9bd603e-6886-4588-bc4a-acdf25d1aa43":["flight_log_record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>68fe499c47a18b90ad9997bf016d4346</master_snapshot>
+        <master_snapshot_digest/>
+        <name>FlowGaze Remediation Ignition</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>38fe499c47a18b90ad9997bf016d43a8</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:36:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fc8c1a8347d50390ad9997bf016d4370</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>FlowGaze Remediation Ignition</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_hub_flow_fc8c1a8347d50390ad9997bf016d4370</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:29:15</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>a863191847e18b90ad9997bf016d43a2</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_variable_value action="delete_multiple" query="document_key=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1848385_flowgaze_flight_log">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>38fe499c47a18b90ad9997bf016d43a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:54</sys_updated_on>
+        <table>x_1848385_flowgaze_flight_log</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>fc8c1a8347d50390ad9997bf016d4370</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:54</sys_created_on>
+        <sys_id>7cfe499c47a18b90ad9997bf016d43a9</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:29:15</sys_updated_on>
+        <trigger display_value="">38fe499c47a18b90ad9997bf016d43a8</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT IN7cfe499c47a18b90ad9997bf016d43a9"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT INb08c1a8347d50390ad9997bf016d4372"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>fc8c1a8347d50390ad9997bf016d4370</id>
+        <name>FlowGaze Telemetry Simulator Engine</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:36:22</sys_created_on>
+        <sys_id>b08c1a8347d50390ad9997bf016d4372</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 11:36:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b08c1a8347d50390ad9997bf016d4372"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT IN8afc160747d50390ad9997bf016d43bd,d6fc160747d50390ad9997bf016d43f8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FlowGaze Remediation Ignition">fc8c1a8347d50390ad9997bf016d4370</model>
+        <model_id>fc8c1a8347d50390ad9997bf016d4370</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_fc8c1a8347d50390ad9997bf016d4370</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:38:22</sys_created_on>
+        <sys_id>8afc160747d50390ad9997bf016d43bd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8afc160747d50390ad9997bf016d43bd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FlowGaze Remediation Ignition">fc8c1a8347d50390ad9997bf016d4370</model>
+        <model_id>fc8c1a8347d50390ad9997bf016d4370</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_fc8c1a8347d50390ad9997bf016d4370</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:38:22</sys_created_on>
+        <sys_id>d6fc160747d50390ad9997bf016d43f8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d6fc160747d50390ad9997bf016d43f8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT IN8efcdac347d50390ad9997bf016d43e0"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="FlowGaze Remediation Ignition">fc8c1a8347d50390ad9997bf016d4370</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:38:21</sys_created_on>
+        <sys_id>8efcdac347d50390ad9997bf016d43e0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:52</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdLFjO2+7uaAB0g3qeNuHIBUoibSJ0qQrUUq8i/x7h7rYskQ5dqxsnaddkTTnzOGZM2QefpgM+ZiZ5+YU+QybPZNyiSOO2HS1xDAs1bDH0ULNLRAPkRTRyjyXUYJ7JonEYooXS4YkLCaIxTAoohBH5rndM1PEEny/im9C2Al+n21T7GkW0/D97Nmj/sgdDTzCxNMMfcfwHzqbS4+JGawLaQwRVn8Wy6+zOeM2mwvmlIUR5ub5w2PPXKIIQkgV/kdtiioMAQnQ2MFW4Nqu41iWM+rb/pnr207oImxZsGGdjxpmqaFlkzB+lpiHOFxz0WAswii842y1XjEHwnN2Fug5pt9h95Gl1hEM2AOcz60/vYKMfDiYCxrgu6WkgucjOc58UrBkwb/m+BWNmKCEyZJGGEli2A8vFWQFokBE7ufiaVIGvKY8y66YZCJAbP2FpIyon0gcK8IJZUC9l3MTiyTK0E+uLu4ml95fn6cXv11NvMnV/XRyczG9ujRfsry8fxO1Y46wwOLl6bysz/6aYqYOkCcLH9D0zDiI6FJ+DiRNS+W99DZqvhA8pBkrDUUH5VS8regy+12StqxWUQeViKWw/776oynffPAw3Z6dIRRi1KJbn1R0W81cA01qSKhmt0vBxcg+Eu5b1v8k4sKY3qrhJ8Rl7EnhoTD0KixBycPGKkURYna5iQfjdDYD2VO+TGT8qqjz3F5eVXCUcPiBtz6Ppo4z2tb83dIY0DxAFZbcFIDJbbHjJOGG4EaQRECKNOBcjXJ3I0OltEBuFmhWMEvuMcOBrIiBfIurX7/TOKZ8VkG/Dp6NNKOzVRVCaarHBH3ssoibpKe1fGrFfHAl2zYhPiaONVR1bFuuT2xraA0QCV3LCpxKJTfBtKKUNUm8S0UfVs9xJka2x+nXKS7AW9Vq2Eu76bbwSxKURArbuOgGmt0RNEdBq9mfe5D/rWWZD19uq3NXah33fhSmCH4Rljnu09v3cEB1IQRnfYP7ERHhWSQSHtZdSO1pUPh3a0VHvuej4J/dYTcrjF+KY/t0ah64ob0ULuKrDtzPJbY/xn1sgem54Hf+YDz2A+QQMjwbYseuud8Ghhbbh3C9V4491emmzQG1yk11gj/A+44A2PDBgwEe74CFMLX+l899DKd7mmPuAdTIY8rLGoY3YzTE5Vy31d4InW7q+9iKJ6NxMLCHw2AIrxaoeNLHPrL7zgCNh2fw5K9VfAPKLphSw8xPecvEqzgD0uIG3/Kp03qcv6dsYyylakeHd+lsPcoDVPqlOhIjMxQRGYpO42az0LjH0P2y12xnXVvIeaNfQ+gvML4VWt3uvgr+qwZOl68nDtf7fahpgXJq14maSNJt1o9+UuH+aDAmrt5iyFhnMRsw7TBP/nqxpxTSVlHp7hn7ll6qreDWi8Ebiqkmk+qNYceVpitS7M5Jcd6PFPfoa1RZi63vyLeA/UAtLLtXvL2PCY49QbQ+TYlR/IkQh4a/MuQcA5kMbsoQylBxu+wc+ZW30chg2ChuLN31KEVzPe1LYcCEEf2UxN+nUdWk0O0LGIdDNBi4Lffhcf0FrAP0Ct6Tb1sHSyTVKW5n7zps3/qe2u5VqaBtRezZlzrNWt+cjsta255ey/r4xrPr/a5BcaIt5fE/RQ+zQUofAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT IN5b8ec95c47a18b90ad9997bf016d432c"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="FlowGaze Remediation Ignition">fc8c1a8347d50390ad9997bf016d4370</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <show_stages>false</show_stages>
+        <subflow display_value="FlowGaze Remediation Router">cae7c9894711cf10ad9997bf016d43a0</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+1TXY/aMBD8K8jPJCIkgYS3qhVSpWtPou29nE7WYm+CJefjHIeDQ/z3rkkOaMudaKX2qY/esXdnZj33O6Ykm7FkkowjCDGaxkGSxSOQaZpOl9komMgoTJENWQkF0s1Mq3xlua5yblBURhK0Bt06bLd7bxAsSh74ojUGS7vfEy5VU2vY3vXXqCJWSkvC2ez+YchqMNTcomGz3U+Q3dbINSxR08MFZkiIcHSupf3ydn7gPbip8sHihfcbktxcgszZRAIcw2DIcGOxlEgMMtANDlkBpQRbme2xQj7I21KfCitV2k57AZtGPVP3cDw8GzBjGx4kURImMc909ZTDM/ITNXZ2l/eG/iDr4GqlBN7WVlVlN8vCUl/TWlS6LcrPnR9uY5hBq+3ZxtqGxmLtdDshvarsy6p6Oq5lrsqDRT2oKwH6eAJrjVq2Fhu35VZ9/dXhrnhzYduosaC5vIC6VmXOa1Ot1WEWUS/8XNPBd9KIY6Py0gfhTPBpK+DPqf7hUL4Do5wjn6gNPXYTv5XqscWP7jcFQgja6tiLlrH0IohTL5XTzINRGIeQBdk0BrY/7IE/tk5aZ1VvCu9MpwuNMKq274jCGnv9+2GftADf+rLLs29pSLJU4HRw02o8C9rfzNQVBE9vjwwHi47h69xfT9T4XybqArNLubog7bfSdWHM/4xRp3EmECYj9OJ4lHhRLAMvDUTsRZMAx8lkMo0x+OOMPXwHZgK0988GAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:08:09</sys_created_on>
+        <sys_id>5b8ec95c47a18b90ad9997bf016d432c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:49</sys_updated_on>
+        <ui_id>e9bd603e-6886-4588-bc4a-acdf25d1aa43</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fc8c1a8347d50390ad9997bf016d4370</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:38:22</sys_created_on>
+        <sys_id>92fc160747d50390ad9997bf016d43ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 11:38:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_fc8c1a8347d50390ad9997bf016d4370</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 11:38:22</sys_created_on>
+        <sys_id>d2fc160747d50390ad9997bf016d43f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 11:38:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_fc8c1a8347d50390ad9997bf016d4370"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>flowgaze_telemetry_simulator_engine</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Flight Log Record","reference":"x_1848385_flowgaze_flight_log","reference_display":"Flight Log","type":"reference","base_type":"reference","usedInstances":{"542faccb-1f1f-4a06-9c4f-67df9a0d5c3f":["record"],"e9bd603e-6886-4588-bc4a-acdf25d1aa43":["flight_log_record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>FlowGaze Remediation Ignition</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="FlowGaze Remediation Ignition">fc8c1a8347d50390ad9997bf016d4370</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>68fe499c47a18b90ad9997bf016d4346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_variable_value action="delete_multiple" query="document_key=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=68fe499c47a18b90ad9997bf016d4346^sys_idNOT IN60fe499c47a18b90ad9997bf016d436d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>68fe499c47a18b90ad9997bf016d4346</id>
+        <name>FlowGaze Remediation Ignition</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>60fe499c47a18b90ad9997bf016d436d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=60fe499c47a18b90ad9997bf016d436d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=68fe499c47a18b90ad9997bf016d4346^sys_idNOT INe4fe499c47a18b90ad9997bf016d436f,f8fe499c47a18b90ad9997bf016d4383"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FlowGaze Remediation Ignition">68fe499c47a18b90ad9997bf016d4346</model>
+        <model_id>68fe499c47a18b90ad9997bf016d4346</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_68fe499c47a18b90ad9997bf016d4346</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>e4fe499c47a18b90ad9997bf016d436f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e4fe499c47a18b90ad9997bf016d436f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FlowGaze Remediation Ignition">68fe499c47a18b90ad9997bf016d4346</model>
+        <model_id>68fe499c47a18b90ad9997bf016d4346</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_68fe499c47a18b90ad9997bf016d4346</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>f8fe499c47a18b90ad9997bf016d4383</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f8fe499c47a18b90ad9997bf016d4383"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=68fe499c47a18b90ad9997bf016d4346^sys_idNOT IN78fe499c47a18b90ad9997bf016d4396"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="FlowGaze Remediation Ignition">68fe499c47a18b90ad9997bf016d4346</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>78fe499c47a18b90ad9997bf016d4396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdLFjO2+7uaAB0g3qeNuHIBUoibSJ0qQrUUq8i/x7h7rYskQ5dqxsnaddkTTnzOGZM2QefpgM+ZiZ5+YU+QybPZNyiSOO2HS1xDAs1bDH0ULNLRAPkRTRyjyXUYJ7JonEYooXS4YkLCaIxTAoohBH5rndM1PEEny/im9C2Al+n21T7GkW0/D97Nmj/sgdDTzCxNMMfcfwHzqbS4+JGawLaQwRVn8Wy6+zOeM2mwvmlIUR5ub5w2PPXKIIQkgV/kdtiioMAQnQ2MFW4Nqu41iWM+rb/pnr207oImxZsGGdjxpmqaFlkzB+lpiHOFxz0WAswii842y1XjEHwnN2Fug5pt9h95Gl1hEM2AOcz60/vYKMfDiYCxrgu6WkgucjOc58UrBkwb/m+BWNmKCEyZJGGEli2A8vFWQFokBE7ufiaVIGvKY8y66YZCJAbP2FpIyon0gcK8IJZUC9l3MTiyTK0E+uLu4ml95fn6cXv11NvMnV/XRyczG9ujRfsry8fxO1Y46wwOLl6bysz/6aYqYOkCcLH9D0zDiI6FJ+DiRNS+W99DZqvhA8pBkrDUUH5VS8regy+12StqxWUQeViKWw/776oynffPAw3Z6dIRRi1KJbn1R0W81cA01qSKhmt0vBxcg+Eu5b1v8k4sKY3qrhJ8Rl7EnhoTD0KixBycPGKkURYna5iQfjdDYD2VO+TGT8qqjz3F5eVXCUcPiBtz6Ppo4z2tb83dIY0DxAFZbcFIDJbbHjJOGG4EaQRECKNOBcjXJ3I0OltEBuFmhWMEvuMcOBrIiBfIurX7/TOKZ8VkG/Dp6NNKOzVRVCaarHBH3ssoibpKe1fGrFfHAl2zYhPiaONVR1bFuuT2xraA0QCV3LCpxKJTfBtKKUNUm8S0UfVs9xJka2x+nXKS7AW9Vq2Eu76bbwSxKURArbuOgGmt0RNEdBq9mfe5D/rWWZD19uq3NXah33fhSmCH4Rljnu09v3cEB1IQRnfYP7ERHhWSQSHtZdSO1pUPh3a0VHvuej4J/dYTcrjF+KY/t0ah64ob0ULuKrDtzPJbY/xn1sgem54Hf+YDz2A+QQMjwbYseuud8Ghhbbh3C9V4491emmzQG1yk11gj/A+44A2PDBgwEe74CFMLX+l899DKd7mmPuAdTIY8rLGoY3YzTE5Vy31d4InW7q+9iKJ6NxMLCHw2AIrxaoeNLHPrL7zgCNh2fw5K9VfAPKLphSw8xPecvEqzgD0uIG3/Kp03qcv6dsYyylakeHd+lsPcoDVPqlOhIjMxQRGYpO42az0LjH0P2y12xnXVvIeaNfQ+gvML4VWt3uvgr+qwZOl68nDtf7fahpgXJq14maSNJt1o9+UuH+aDAmrt5iyFhnMRsw7TBP/nqxpxTSVlHp7hn7ll6qreDWi8Ebiqkmk+qNYceVpitS7M5Jcd6PFPfoa1RZi63vyLeA/UAtLLtXvL2PCY49QbQ+TYlR/IkQh4a/MuQcA5kMbsoQylBxu+wc+ZW30chg2ChuLN31KEVzPe1LYcCEEf2UxN+nUdWk0O0LGIdDNBi4Lffhcf0FrAP0Ct6Tb1sHSyTVKW5n7zps3/qe2u5VqaBtRezZlzrNWt+cjsta255ey/r4xrPr/a5BcaIt5fE/RQ+zQUofAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=68fe499c47a18b90ad9997bf016d4346^sys_idNOT INb0fe499c47a18b90ad9997bf016d4398"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="FlowGaze Remediation Ignition">68fe499c47a18b90ad9997bf016d4346</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <show_stages>false</show_stages>
+        <subflow display_value="FlowGaze Remediation Router">cae7c9894711cf10ad9997bf016d43a0</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/9WTX2vbMBTFv0rRsx3ixE7svI2WwKBbId36Uoq5lq4dgfynstQmDfnuu4rd1Nuy0kFX2KPvvZJ+51yf2x2Tgi1YPIsnIUwxnEdBnEdjEEmSzLN8HMxEOE2QeayCEmkyV7JYm1TVRaqR11pQ6wGUdb3d7lwjGBRpMOJWa6zMfk99IdtGwfamH6MKX0slqM8Wt3cea0DT5QY1W+x+ab2VTkGGikaXB7yzy7o4Wz3jvUJuto1racyRnuTYly7721aDOh1wgIHHcGOwEkhkOagWPVZCJcDUenuskA3iqlIvhbWsTCe9hE0rn+jV6cQbPLxgmzSIw3gaR2mu6scCnjB9QWaD2bT38ye5NJBfgIFroy03Vh+NriXHtjNTYA5WmfNhrRu4aoysq+6IgUy9hYfXypbV185cdrx9sGXbEis2ziynvrciv17Xj0dnl7I6+No3Vc1BDUYRNF8vJSr3H1S2zGjWY2CMlpk1TsSOWfnt9zV2xVOLRIUl8aQlNI2sirTR9YM8MJCkclQo+hg5ycTeyqIaAXfmjGjFMFpS/eJQvgEtnVNf6JoDlJXfK3lv8bNDDTjn9ItM/DCLhB9ClPiJmOc+jKfRFPIgn0fA9h5rt+25grZ9sZFEpPfWmdCZ2tuXdutxR7iWjflEUA/YO7X3+hwH+FpSskEaNJkgJDhlqbYKBzF+h8S+gUMdV3MEOVt1IH9G/Pu8Tj4yryeIT6X2hOR/n90TbB+fYI1Gb+lG8iFt/4sgT3KOMBujH0Xj2A8jEfhJwCM/nAU4iWezeYTBOwb57gcNShENkgcAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>b0fe499c47a18b90ad9997bf016d4398</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <ui_id>e9bd603e-6886-4588-bc4a-acdf25d1aa43</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_68fe499c47a18b90ad9997bf016d4346</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>b4fe499c47a18b90ad9997bf016d438a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_68fe499c47a18b90ad9997bf016d4346</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:53</sys_created_on>
+        <sys_id>f4fe499c47a18b90ad9997bf016d437f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_68fe499c47a18b90ad9997bf016d4346"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>fc8c1a8347d50390ad9997bf016d4370</sys_id>
+        <latest_snapshot>68fe499c47a18b90ad9997bf016d4346</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=fc8c1a8347d50390ad9997bf016d4370^sys_idNOT IN7cfe499c47a18b90ad9997bf016d43b8"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"7cfe499c47a18b90ad9997bf016d43b8","name":"plan","plan_signature":null}}</plan>
+        <plan_id>fc8c1a8347d50390ad9997bf016d4370</plan_id>
+        <snapshot>360f4d9c47a18b90ad9997bf016d4328</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 03:09:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7cfe499c47a18b90ad9997bf016d43b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 03:09:54</sys_updated_on>
+        <trigger display_value="">38fe499c47a18b90ad9997bf016d43a8</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=fc8c1a8347d50390ad9997bf016d4370"/>
+</record_update>

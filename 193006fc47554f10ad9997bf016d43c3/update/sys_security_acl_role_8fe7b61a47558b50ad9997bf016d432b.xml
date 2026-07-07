@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-08 05:40:40</sys_created_on>
+        <sys_id>8fe7b61a47558b50ad9997bf016d432b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1848385_flowgaze_flowgaze_sbom_inbound_buffer.x_1848385_flowgaze.flowgaze_sbom_inbound_buffer_user</sys_name>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_security_acl display_value="x_1848385_flowgaze_flowgaze_sbom_inbound_buffer">83e7b61a47558b50ad9997bf016d4326</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_8fe7b61a47558b50ad9997bf016d432b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-08 05:40:40</sys_updated_on>
+        <sys_user_role display_value="x_1848385_flowgaze.flowgaze_sbom_inbound_buffer_user" name="x_1848385_flowgaze.flowgaze_sbom_inbound_buffer_user">fae7361a47558b50ad9997bf016d432f</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

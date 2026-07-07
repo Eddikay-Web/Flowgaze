@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7f158e7847954f10ad9997bf016d431f" label="Payload Vault" max_length="40" name="x_1848385_flowgaze_payload_vault" text_index="true" type="collection">
+        <element label="Flight Log" max_length="32" name="flight_log" reference="x_1848385_flowgaze_flight_log" type="reference"/>
+        <element display="true" label="Raw Payload" max_length="4000" name="raw_payload" type="string"/>
+        <element label="HTTP Status Code" max_length="40" name="http_status_code" type="integer"/>
+        <element label="Parsed Error Summary" max_length="1000" name="parsed_error_summary" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="flight_log"/>
+        </index>
+    </element>
+</database>

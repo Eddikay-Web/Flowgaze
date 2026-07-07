@@ -6,7 +6,7 @@
         <disable_auto_reflow>false</disable_auto_reflow>
         <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
-        <macroponent display_value="Flight Log">aba9423447d54f10ad9997bf016d439e</macroponent>
+        <macroponent display_value="Flight Log Record Page">aba9423447d54f10ad9997bf016d439e</macroponent>
         <macroponent_config/>
         <name>Flight Log Record Page</name>
         <order>100</order>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dc560a3c47954f10ad9997bf016d4317" label="Remediation Rule" max_length="40" name="x_1848385_flowgaze_remediation_rule" text_index="true" type="collection">
+        <element default="60" display="true" label="Retry Delay (s)" max_length="255" name="retry_delay_s" type="glide_duration"/>
+        <element default="3" label="Max Retry Attempts" max_length="255" name="max_retry_attempts" type="integer"/>
+        <element label="Matching Error String" max_length="255" name="matching_error_string" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Rule Name" max_length="100" name="rule_name" type="string"/>
+        <element default="true" label="Active" max_length="255" name="active" type="boolean"/>
+    </element>
+</database>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="FlowGaze Engine">4f81f9494795cf10ad9997bf016d43d8</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>Operational Workspace</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query>https://dev342335.service-now.com/now/platform-analytics-workspace/dashboards/params/edit/false/sys-id/c25b210d4755cf10ad9997bf016d436b</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-04 03:28:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0ad1f5894795cf10ad9997bf016d4304</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Operational Workspace</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_update_name>sys_app_module_0ad1f5894795cf10ad9997bf016d4304</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-04 03:28:29</sys_updated_on>
+        <timeline_page/>
+        <title>Operational Workspace</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</application>
+        <file_path/>
+        <instance_id>0f47966593d1a65cc4e8ddd548373cda</instance_id>
+        <instance_name>dev342335</instance_name>
+        <name>sys_app_module_0ad1f5894795cf10ad9997bf016d4304</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="FlowGaze Engine">4f81f9494795cf10ad9997bf016d43d8</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>DIRECT</link_type><map_page/><mobile_title>Operational Workspace</mobile_title><mobile_view_name>Mobile</mobile_view_name><name/><order>100</order><override_menu_roles>false</override_menu_roles><query>https://dev342335.service-now.com/now/platform-analytics-workspace/dashboards/params/edit/false/sys-id/c25b210d4755cf10ad9997bf016d436b</query><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-04 03:28:29</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0ad1f5894795cf10ad9997bf016d4304</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Operational Workspace</sys_name><sys_overrides/><sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package><sys_policy/><sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope><sys_update_name>sys_app_module_0ad1f5894795cf10ad9997bf016d4304</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-04 03:28:29</sys_updated_on><timeline_page/><title>Operational Workspace</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1603059861</payload_hash>
+        <record_name>Operational Workspace</record_name>
+        <reverted_from/>
+        <source>5260b1c54795cf10ad9997bf016d4373</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-04 03:28:29</sys_created_on>
+        <sys_id>2743394d4795cf10ad9997bf016d43f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e90ace0b00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-04 03:28:29</sys_updated_on>
+        <type>Module</type>
+        <update_guid>e343394d2995cf105c9411cb98bcd2f4</update_guid>
+        <update_guid_history>e343394d2995cf105c9411cb98bcd2f4:-1603059861</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Operational Workspace">04ccb6fa47598f50ad9997bf016d4306</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-09 19:18:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>05b6cdfae469491480aad82fa43bf889</sys_id>
+        <sys_metadata>0ad1f5894795cf10ad9997bf016d4304</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Operational Workspace</sys_name>
+        <sys_package display_value="FlowGaze" source="x_1848385_flowgaze">193006fc47554f10ad9997bf016d43c3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="FlowGaze">193006fc47554f10ad9997bf016d43c3</sys_scope>
+        <sys_scope_delete display_value="">1c289cbc1d4d4fb288d44dacf1e4ac04</sys_scope_delete>
+        <sys_update_name>sys_app_module_0ad1f5894795cf10ad9997bf016d4304</sys_update_name>
+        <sys_update_version display_value="sys_app_module_0ad1f5894795cf10ad9997bf016d4304">2743394d4795cf10ad9997bf016d43f5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-09 19:18:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

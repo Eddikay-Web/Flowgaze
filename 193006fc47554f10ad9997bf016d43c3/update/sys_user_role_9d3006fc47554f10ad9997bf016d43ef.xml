@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Default admin role</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>sMrbXVKZ1yvoy/rUcGE1n9J0KQBcO+MfQ6c42zr2F6E=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1848385_flowgaze.admin</name>

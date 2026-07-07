@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="20b3ba9e47158b50ad9997bf016d43ea" extends="cmdb_ci" label="FlowGaze SDLC Component" max_length="40" name="x_1848385_flowgaze_flowgaze_sdlc_component" type="collection"/>
+</database>
